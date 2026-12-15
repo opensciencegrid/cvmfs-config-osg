@@ -1,8 +1,8 @@
 Summary: CernVM File System OSG Configuration and Public Keys
 Name: cvmfs-config-osg
-Version: 2.6
+Version: 2.7
 # The release_prefix macro is used in the OBS prjconf, don't change its name
-%define release_prefix 2
+%define release_prefix 1
 Release: %{release_prefix}%{?dist}
 # download with:
 # $ curl -L -o cvmfs-config-osg-%{version}.tar.gz \
@@ -42,6 +42,10 @@ make install-redhat DESTDIR=$RPM_BUILD_ROOT
 %config %{_sysconfdir}/cvmfs/config.d/*
 
 %changelog
+* Tue Dec 15 2026 Dave Dykstra <dwd@fnal.gov> - 2.7-1
+- Change the port used for the BNL & FNAL CDN stratum 1 servers for the
+  configuration repository from 80 to 8080.  BNL no longer allows port 80.
+
 * Wed Sep  3 2025 Dave Dykstra <dwd@fnal.gov> - 2.6-2
 - Add support for building the rpm on OBS for Fedora by using the
   release_prefix macro.

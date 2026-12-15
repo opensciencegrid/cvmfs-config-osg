@@ -1,7 +1,7 @@
 # created by obsupdate.sh, do not edit by hand
-Debtransform-Tar: cvmfs-config-osg-2.6.tar.gz
+Debtransform-Tar: cvmfs-config-osg-2.7.tar.gz
 Format: 1.0
-Version: 2.6.2
+Version: 2.7.1
 Binary: cvmfs-config-osg
 Source: cvmfs-config-osg
 Maintainer: Dave Dykstra <dwd@fnal.gov>
